@@ -32,8 +32,8 @@
 
 | Unidad | Descripción | Estado | Acceso |
 | :---: | :--- | :---: | :---: |
-| **Unidad 1** | Análisis de lógica combinacional con diseño clásico | 🟢 Disponible | [🔌 Ver Apuntes](./UNIDAD1.md) |
-| **Unidad 2** | -- | 🟢 Disponible | [🔌 Ver Apuntes](./UNIDAD2.md) |
+| **Unidad 1** | Diseño e implementación de circuitos combinacionales | 🟢 Disponible | [🔌 Ver Apuntes](./UNIDAD1.md) |
+| **Unidad 2** | Análisis de la lógica secuencial con diseño clásico | 🟢 Disponible | [🔌 Ver Apuntes](./UNIDAD2.md) |
 | **Unidad 3** | -- | ⚪ Próximamente | `No disponible` |
 
 
