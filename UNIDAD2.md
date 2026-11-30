@@ -1,4 +1,4 @@
-# 📂 Unidad 1: Análisis de la lógica secuencial con diseño clásico
+# 📂 Unidad 2: Análisis de la lógica secuencial con diseño clásico
 <div align ="center">
 
 
