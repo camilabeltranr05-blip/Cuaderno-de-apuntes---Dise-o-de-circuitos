@@ -1,4 +1,4 @@
-# 📂 Unidad 1: Análisis de lógica combinacional con diseño clásico
+# 📂 Unidad 1: Diseño e implementación de circuitos combinacionales
 <div align ="center">
 
 
