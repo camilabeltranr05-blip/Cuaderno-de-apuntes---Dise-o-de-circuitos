@@ -8,7 +8,7 @@
 
 | Semana | Temas y Contenidos de la Semana | Estado | Acceso a Apuntes |
 | :----: | :--- | :---: | :---: |
-| **Semana 5** | **Latch SR y latch D; realimentación como mecanismo de memoria**<br>• Señal de reloj y diagramas de tiempo<br>• Generación de reloj con el temporizador 555 | 🟢 Disponible | [![Ver Apuntes](https://img.shields.io/badge/SEMANA_5-Ver_Apuntes-007ACC?style=for-the-badge&logo=codeforces&logoColor=white)](./U2S5.md) |
+| **Semana 5** | • **Latch SR y latch D; realimentación como mecanismo de memoria**<br>• Señal de reloj y diagramas de tiempo<br>• Generación de reloj con el temporizador 555 | 🟢 Disponible | [![Ver Apuntes](https://img.shields.io/badge/SEMANA_5-Ver_Apuntes-007ACC?style=for-the-badge&logo=codeforces&logoColor=white)](./U2S5.md) |
 | **Semana 6** | -- | ⚪ Próximamente | `No disponible` |
 | **Semana 7** | -- | ⚪ Próximamente | `No disponible` |
 | **Semana 8** | -- | ⚪ Próximamente | `No disponible` |
