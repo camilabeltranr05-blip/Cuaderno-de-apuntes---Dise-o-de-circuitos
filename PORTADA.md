@@ -36,6 +36,8 @@
 | **Unidad 2** | Análisis de la lógica secuencial con diseño clásico | 🟢 Disponible | [🔌 Ver Apuntes](./UNIDAD2.md) |
 | **Unidad 3** | -- | ⚪ Próximamente | `No disponible` |
 
+<br><br>
+
 
 ## Declaración de Uso de Inteligencia Artificial
 <br>
