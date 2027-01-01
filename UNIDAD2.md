@@ -10,7 +10,7 @@
 | :----: | :--- | :---: | :---: |
 | **Semana 5** | • Multiplexores<br>• Demultiplexores <br>• Codificadores<br>• Decodificadores<br>• Display de 7 segmentos y Decodificador BCD<br>• Expansión de Bloques Funcionales<br>• Implementación de Funciones Lógicas con Multiplexor| 🟢 Disponible | [![Ver Apuntes](https://img.shields.io/badge/SEMANA_5-Ver_Apuntes-007ACC?style=for-the-badge&logo=codeforces&logoColor=white)](./U2S5.md) |
 | **Semana 7** | • Fundamentos de lógica secuencial<br>• Latches básicos y habilitados<br>• Señal de reloj y temporización (NE555)| 🟢 Disponible | [![Ver Apuntes](https://img.shields.io/badge/SEMANA_7-Ver_Apuntes-007ACC?style=for-the-badge&logo=codeforces&logoColor=white)](./U2S7.md) |
-| **Semana 8** | -- | ⚪ Próximamente | `No disponible` |
+| **Semana 8** | • Fundamentos de disparo y sincronización<br>• Tipos de flip-flops (D,JK y T)<br>• Tablas y ecuaciones| 🟢 Disponible | [![Ver Apuntes](https://img.shields.io/badge/SEMANA_8-Ver_Apuntes-007ACC?style=for-the-badge&logo=codeforces&logoColor=white)](./U2S8.md) |
 | **Semana 9** | -- | ⚪ Próximamente | `No disponible` |
 ---
 
