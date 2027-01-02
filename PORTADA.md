@@ -30,6 +30,8 @@
 
 ### CONTENIDO DEL CURSO
 
+---
+
 | Unidad | Descripción | Estado | Acceso |
 | :---: | :--- | :---: | :---: |
 | **Unidad 1** | Diseño e implementación de circuitos combinacionales | 🟢 Disponible | [🔌 Ver Apuntes](./UNIDAD1.md) |
@@ -38,9 +40,12 @@
 
 <br><br>
 
+---
 
 ## DECLARACIÓN DE USO DE INTELIGENCIA ARTIFICIAL
 <br>
+
+---
 
 </div>
 
