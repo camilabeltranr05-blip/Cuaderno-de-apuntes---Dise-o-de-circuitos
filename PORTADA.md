@@ -30,7 +30,7 @@
 
 ### CONTENIDO DEL CURSO
 
----
+
 
 | Unidad | Descripción | Estado | Acceso |
 | :---: | :--- | :---: | :---: |
@@ -44,8 +44,6 @@
 
 ## DECLARACIÓN DE USO DE INTELIGENCIA ARTIFICIAL
 <br>
-
----
 
 </div>
 
