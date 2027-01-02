@@ -39,7 +39,7 @@
 <br><br>
 
 
-## Declaración de Uso de Inteligencia Artificial
+## DECLARACIÓN DE USO DE INTELIGENCIA ARTIFICIAL
 <br>
 
 </div>
